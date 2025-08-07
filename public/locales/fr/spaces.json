@@ -1,0 +1,52 @@
+{
+  "title": "Espaces Communs",
+  "subtitle": "Explorez nos beaux espaces communs conçus pour inspirer, détendre et connecter. Chaque espace offre sa propre atmosphère et son propre but pour votre plaisir.",
+  "spaces": {
+    "pool": {
+      "name": "🏊 Piscine",
+      "title": "Zone Piscine Rafraîchissante",
+      "description": "Plongez dans la détente à notre belle piscine, entourée de chaises longues confortables et de plantes tropicales. L'endroit parfait pour se rafraîchir pendant les journées chaudes ou profiter d'une baignade matinale paisible.",
+      "hours": "Ouvert quotidiennement : 7h00 - 21h00",
+      "features": [
+        "Piscine chauffée cristalline",
+        "Chaises longues confortables",
+        "Service au bord de la piscine disponible",
+        "Serviettes fournies",
+        "Installations de change",
+        "Équipement de sécurité"
+      ],
+      "amenities": [
+        "Service de bar au bord de la piscine",
+        "Serviettes fraîches disponibles",
+        "Ombre de parasol",
+        "Jouets de piscine pour enfants"
+      ]
+    }
+  },
+  "guidelines": {
+    "title": "Directives des Espaces",
+    "do": {
+      "title": "✅ Veuillez Faire",
+      "items": [
+        "Respecter les heures de silence dans la bibliothèque",
+        "Nettoyer après avoir utilisé les fournitures d'art",
+        "Utiliser les serviettes de piscine et les rendre",
+        "Profiter des spots photo du jardin"
+      ]
+    },
+    "dont": {
+      "title": "❌ Veuillez Ne Pas",
+      "items": [
+        "Courir autour de la zone piscine",
+        "Cueillir les fleurs du jardin",
+        "Utiliser les fournitures d'art sans permission",
+        "Faire du bruit dans les espaces calmes"
+      ]
+    }
+  },
+  "cta": {
+    "title": "Prêt à Découvrir Nos Espaces ?",
+    "description": "Réservez votre séjour aujourd'hui et profitez d'un accès complet à tous nos beaux espaces communs.",
+    "button": "Voir Nos Chambres"
+  }
+}

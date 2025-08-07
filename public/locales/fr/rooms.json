@@ -1,0 +1,63 @@
+{
+  "title": "Nos Chambres",
+  "subtitle": "Découvrez nos chambres soigneusement conçues, chacune offrant un caractère unique, un confort moderne et une inspiration artistique pour votre séjour parfait.",
+  "needHelp": "Besoin d'Aide pour Choisir ?",
+  "helpDescription": "Contactez-nous directement et nous vous aiderons à trouver la chambre parfaite pour votre séjour.",
+  "contactWhatsApp": "Nous Contacter sur WhatsApp",
+  "rooms": {
+    "deluxe-garden": {
+      "name": "Vue Jardin Deluxe",
+      "description": "Chambre spacieuse avec de belles vues sur le jardin, dotée d'un lit king-size confortable, d'une salle de bain moderne attenante et d'un balcon privé donnant sur notre jardin artistique.",
+      "features": ["Lit king-size", "Vue jardin", "Balcon privé", "Salle de bain attenante", "Climatisation", "Wi-Fi gratuit"],
+      "bonuses": ["Petit-déjeuner gratuit", "Accès piscine", "Accès jardin", "Boisson de bienvenue"],
+      "size": "35 m²",
+      "beds": "1 lit King",
+      "view": "Vue jardin"
+    },
+    "classic-twin": {
+      "name": "Chambre Twin Classique",
+      "description": "Chambre twin confortable parfaite pour les amis ou la famille, avec deux lits simples, une décoration artistique et tous les équipements modernes pour un séjour agréable.",
+      "features": ["Lits jumeaux", "Décoration artistique", "Salle de bain attenante", "Climatisation", "Wi-Fi gratuit", "Bureau de travail"],
+      "bonuses": ["Petit-déjeuner gratuit", "Accès piscine", "Produits de toilette gratuits"],
+      "size": "28 m²",
+      "beds": "2 lits simples",
+      "view": "Vue cour"
+    },
+    "superior-suite": {
+      "name": "Suite Supérieure",
+      "description": "Suite luxueuse avec salon séparé, dotée d'un mobilier haut de gamme, de touches artistiques et de vues panoramiques. Parfaite pour les occasions spéciales ou les séjours prolongés.",
+      "features": ["Lit king-size", "Salon séparé", "Mobilier haut de gamme", "Vues panoramiques", "Mini bar", "Coin salon"],
+      "bonuses": ["Petit-déjeuner gratuit", "Accès piscine", "Champagne de bienvenue", "Départ tardif", "Réduction service en chambre"],
+      "size": "50 m²",
+      "beds": "1 lit King + Canapé-lit",
+      "view": "Vue panoramique"
+    },
+    "artist-loft": {
+      "name": "Loft de l'Artiste",
+      "description": "Chambre unique de style loft avec de hauts plafonds et une inspiration artistique partout. Dispose d'un espace de travail créatif, d'un coin lecture confortable et d'une lumière naturelle abondante.",
+      "features": ["Hauts plafonds", "Espace de travail créatif", "Coin lecture", "Lumière naturelle", "Éléments artistiques", "Kitchenette"],
+      "bonuses": ["Petit-déjeuner gratuit", "Accès piscine", "Fournitures d'art fournies", "Accès jardin"],
+      "size": "42 m²",
+      "beds": "1 lit Queen",
+      "view": "Vue lucarne"
+    },
+    "family-room": {
+      "name": "Chambre Familiale",
+      "description": "Chambre familiale spacieuse pouvant accueillir jusqu'à 4 personnes, avec des espaces communicants et des équipements adaptés aux familles. Parfaite pour créer des souvenirs durables ensemble.",
+      "features": ["Connecte deux espaces", "Adapté aux familles", "Espace supplémentaire", "Équipements de sécurité enfants", "Espace de divertissement", "Mini frigo"],
+      "bonuses": ["Petit-déjeuner gratuit pour tous", "Accès piscine", "Kit de bienvenue enfants", "Jeux de famille fournis"],
+      "size": "60 m²",
+      "beds": "1 lit King + 2 lits simples",
+      "view": "Vue jardin & piscine"
+    },
+    "romantic-escape": {
+      "name": "Évasion Romantique",
+      "description": "Chambre intime conçue pour les couples, avec une décoration romantique, un éclairage doux et des touches spéciales pour rendre votre séjour inoubliable.",
+      "features": ["Décoration romantique", "Éclairage doux", "Touches spéciales", "Terrasse privée", "Baignoire jacuzzi", "Pétales de rose"],
+      "bonuses": ["Petit-déjeuner gratuit", "Accès piscine", "Champagne à l'arrivée", "Réduction spa couple"],
+      "size": "38 m²",
+      "beds": "1 lit King",
+      "view": "Terrasse privée"
+    }
+  }
+}

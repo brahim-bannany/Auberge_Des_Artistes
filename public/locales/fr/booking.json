@@ -1,0 +1,42 @@
+{
+  "title": "Réservez Votre Séjour",
+  "subtitle": "Réservez votre chambre parfaite à l'Ouberge des Artistes. Remplissez le formulaire ci-dessous et nous confirmerons votre réservation via WhatsApp.",
+  "form": {
+    "title": "Détails de Réservation",
+    "selectRoom": "Sélectionner une Chambre *",
+    "chooseRoom": "Choisir une chambre...",
+    "checkIn": "Date d'Arrivée *",
+    "checkOut": "Date de Départ *",
+    "guests": "Nombre de Invités",
+    "guest": "Invité",
+    "guests_plural": "Invités",
+    "specialRequests": "Demandes Spéciales (Optionnel)",
+    "requestsPlaceholder": "Toute exigence spéciale, restrictions alimentaires, détails de célébration, etc.",
+    "sendBooking": "Envoyer Demande de Réservation via WhatsApp",
+    "required": "* Champs obligatoires. Vous serez redirigé vers WhatsApp pour compléter votre réservation."
+  },
+  "included": {
+    "title": "Ce qui est Inclus",
+    "items": [
+      "Petit-déjeuner quotidien gratuit",
+      "Accès à la piscine et au jardin",
+      "Wi-Fi gratuit partout",
+      "Accès à tous les espaces communs",
+      "Support client 24h/24 et 7j/7"
+    ]
+  },
+  "info": {
+    "title": "Informations de Réservation",
+    "checkInTime": "Arrivée : À partir de 15h00",
+    "checkOutTime": "Départ : Jusqu'à 11h00",
+    "cancellation": "Annulation gratuite jusqu'à 24 heures avant l'arrivée",
+    "payment": "Espèces ou carte acceptées à l'arrivée",
+    "confirmation": "Confirmation instantanée via WhatsApp"
+  },
+  "questions": {
+    "title": "Questions sur Votre Réservation ?",
+    "description": "Notre équipe est prête à vous aider à planifier le séjour parfait. Contactez-nous directement pour toute question ou arrangement spécial.",
+    "chat": "Chatter sur WhatsApp",
+    "contact": "Voir les Informations de Contact"
+  }
+}

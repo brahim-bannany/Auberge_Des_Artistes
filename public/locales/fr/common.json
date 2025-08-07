@@ -1,0 +1,64 @@
+{
+  "navigation": {
+    "home": "Accueil",
+    "rooms": "Chambres",
+    "spaces": "Espaces",
+    "restaurant": "Restaurant",
+    "book": "Réserver",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Ouberge des Artistes",
+    "subtitle": "Découvrez l'hospitalité authentique dans notre refuge artistique",
+    "exploreRooms": "Découvrir les Chambres",
+    "bookNow": "Réserver Maintenant"
+  },
+  "welcome": {
+    "title": "Bienvenue dans Notre Havre Artistique",
+    "description": "Niché dans un lieu serein, l'Ouberge des Artistes offre un mélange unique de confort, de créativité et d'excellence culinaire. Notre maison d'hôtes est conçue pour inspirer et revitaliser, vous offrant une expérience inoubliable.",
+    "comfortableRooms": {
+      "title": "Chambres Confortables",
+      "description": "Chambres magnifiquement aménagées avec des touches artistiques, des équipements modernes et des vues imprenables."
+    },
+    "exquisiteCuisine": {
+      "title": "Cuisine Exquise",
+      "description": "Savourez de délicieux plats locaux et internationaux préparés avec des ingrédients frais et de saison."
+    },
+    "peacefulSpaces": {
+      "title": "Espaces Paisibles",
+      "description": "Détendez-vous dans notre beau jardin, rafraîchissez-vous dans la piscine, ou trouvez l'inspiration dans nos espaces artistiques."
+    }
+  },
+  "features": {
+    "title": "Votre Escapade Parfaite vous Attend",
+    "description": "Que vous recherchiez une retraite romantique, des vacances en famille ou une évasion paisible, notre maison d'hôtes offre le cadre parfait pour votre séjour.",
+    "freeBreakfast": "Petit-déjeuner gratuit inclus",
+    "poolAccess": "Accès à la piscine et au jardin",
+    "restaurant": "Restaurant sur place",
+    "artisticAmbiance": "Ambiance artistique",
+    "viewRooms": "Voir Nos Chambres"
+  },
+  "cta": {
+    "title": "Prêt pour Votre Évasion Artistique ?",
+    "description": "Réservez votre séjour aujourd'hui et découvrez le mélange parfait de confort, créativité et cuisine.",
+    "reserveRoom": "Réserver Votre Chambre"
+  },
+  "footer": {
+    "copyright": "© 2024 Ouberge des Artistes. Tous droits réservés."
+  },
+  "common": {
+    "price": "Prix",
+    "perNight": "/nuit",
+    "features": "Caractéristiques",
+    "amenities": "Équipements",
+    "size": "Taille",
+    "beds": "Lits",
+    "view": "Vue",
+    "reserve": "Réserver",
+    "reserveViaWhatsApp": "Réserver via WhatsApp",
+    "contactUs": "Nous Contacter",
+    "openingHours": "Heures d'Ouverture",
+    "daily": "Quotidien",
+    "needHelp": "Besoin d'Aide ?"
+  }
+}

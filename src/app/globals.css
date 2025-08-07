@@ -50,3 +50,28 @@ body {
 .font-inter {
   font-family: var(--font-inter), sans-serif;
 }
+
+/* RTL Support */
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] .text-left {
+  text-align: right;
+}
+
+[dir="rtl"] .text-right {
+  text-align: left;
+}
+
+/* Language switcher RTL adjustments */
+[dir="rtl"] .language-switcher .absolute {
+  left: 0;
+  right: auto;
+}
+
+/* Button and link spacing */
+[dir="rtl"] .btn-primary,
+[dir="rtl"] .btn-secondary {
+  text-align: center;
+}
