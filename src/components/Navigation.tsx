@@ -3,18 +3,21 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import LanguageSwitcher from './LanguageSwitcher';
+import { useTranslations } from '@/hooks/useTranslations';
 
 const Navigation = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const pathname = usePathname();
+  const { t } = useTranslations();
 
   const navItems = [
-    { href: '/', label: 'Home' },
-    { href: '/rooms', label: 'Rooms' },
-    { href: '/spaces', label: 'Spaces' },
-    { href: '/restaurant', label: 'Restaurant' },
-    { href: '/book', label: 'Book Now' },
-    { href: '/contact', label: 'Contact' },
+    { href: '/', label: t('navigation.home') },
+    { href: '/rooms', label: t('navigation.rooms') },
+    { href: '/spaces', label: t('navigation.spaces') },
+    { href: '/restaurant', label: t('navigation.restaurant') },
+    { href: '/book', label: t('navigation.book') },
+    { href: '/contact', label: t('navigation.contact') },
   ];
 
   const isActive = (href: string) => pathname === href;
