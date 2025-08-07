@@ -1,0 +1,63 @@
+{
+  "title": "Our Rooms",
+  "subtitle": "Discover our thoughtfully designed rooms, each offering unique character, modern comfort, and artistic inspiration for your perfect stay.",
+  "needHelp": "Need Help Choosing?",
+  "helpDescription": "Contact us directly and we'll help you find the perfect room for your stay.",
+  "contactWhatsApp": "Contact Us on WhatsApp",
+  "rooms": {
+    "deluxe-garden": {
+      "name": "Deluxe Garden View",
+      "description": "Spacious room with beautiful garden views, featuring a comfortable king-size bed, modern en-suite bathroom, and a private balcony overlooking our artistic garden.",
+      "features": ["King-size bed", "Garden view", "Private balcony", "En-suite bathroom", "Air conditioning", "Free Wi-Fi"],
+      "bonuses": ["Free breakfast", "Pool access", "Garden access", "Welcome drink"],
+      "size": "35 m²",
+      "beds": "1 King bed",
+      "view": "Garden view"
+    },
+    "classic-twin": {
+      "name": "Classic Twin Room",
+      "description": "Comfortable twin room perfect for friends or family, featuring two single beds, artistic décor, and all modern amenities for a pleasant stay.",
+      "features": ["Twin beds", "Artistic décor", "En-suite bathroom", "Air conditioning", "Free Wi-Fi", "Work desk"],
+      "bonuses": ["Free breakfast", "Pool access", "Complimentary toiletries"],
+      "size": "28 m²",
+      "beds": "2 Single beds",
+      "view": "Courtyard view"
+    },
+    "superior-suite": {
+      "name": "Superior Suite",
+      "description": "Luxurious suite with separate living area, featuring premium furnishings, artistic touches, and panoramic views. Perfect for special occasions or extended stays.",
+      "features": ["King-size bed", "Separate living area", "Premium furnishings", "Panoramic views", "Mini bar", "Seating area"],
+      "bonuses": ["Free breakfast", "Pool access", "Welcome champagne", "Late checkout", "Room service discount"],
+      "size": "50 m²",
+      "beds": "1 King bed + Sofa bed",
+      "view": "Panoramic view"
+    },
+    "artist-loft": {
+      "name": "Artist's Loft",
+      "description": "Unique loft-style room with high ceilings and artistic inspiration throughout. Features creative workspace, cozy reading nook, and abundant natural light.",
+      "features": ["High ceilings", "Creative workspace", "Reading nook", "Natural light", "Artistic features", "Kitchenette"],
+      "bonuses": ["Free breakfast", "Pool access", "Art supplies provided", "Garden access"],
+      "size": "42 m²",
+      "beds": "1 Queen bed",
+      "view": "Skylight view"
+    },
+    "family-room": {
+      "name": "Family Room",
+      "description": "Spacious family room accommodating up to 4 guests, with connecting areas and family-friendly amenities. Perfect for creating lasting memories together.",
+      "features": ["Connects two areas", "Family-friendly", "Extra space", "Child safety features", "Entertainment area", "Mini fridge"],
+      "bonuses": ["Free breakfast for all", "Pool access", "Children's welcome kit", "Family games provided"],
+      "size": "60 m²",
+      "beds": "1 King + 2 Single beds",
+      "view": "Garden & pool view"
+    },
+    "romantic-escape": {
+      "name": "Romantic Escape",
+      "description": "Intimate room designed for couples, featuring romantic décor, soft lighting, and special touches to make your stay unforgettable.",
+      "features": ["Romantic décor", "Soft lighting", "Special touches", "Private terrace", "Jacuzzi tub", "Rose petals"],
+      "bonuses": ["Free breakfast", "Pool access", "Champagne on arrival", "Couple's spa discount"],
+      "size": "38 m²",
+      "beds": "1 King bed",
+      "view": "Private terrace"
+    }
+  }
+}
