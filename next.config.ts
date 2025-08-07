@@ -1,15 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  images: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'images.unsplash.com',
-        port: '',
-        pathname: '/**',
-      },
-    ],
+  /* config options here */
+  i18n: {
+    locales: ['fr', 'en', 'ar'],
+    defaultLocale: 'fr',
+    localeDetection: true,
   },
 };
 
