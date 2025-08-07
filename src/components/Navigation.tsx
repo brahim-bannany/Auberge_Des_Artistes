@@ -51,6 +51,7 @@ const Navigation = () => {
                 {item.label}
               </Link>
             ))}
+            <LanguageSwitcher />
           </div>
 
           {/* Mobile menu button */}
