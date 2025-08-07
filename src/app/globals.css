@@ -28,11 +28,11 @@ body {
 }
 
 .btn-primary {
-  @apply bg-amber-600 hover:bg-amber-700 text-white px-6 py-3 rounded-lg font-medium transition-colors duration-200 shadow-md hover:shadow-lg;
+  @apply bg-amber-600 hover:bg-amber-700 text-white px-4 py-2 sm:px-6 sm:py-3 rounded-lg font-medium transition-colors duration-200 shadow-md hover:shadow-lg text-sm sm:text-base;
 }
 
 .btn-secondary {
-  @apply bg-white hover:bg-amber-50 text-amber-700 border border-amber-300 px-6 py-3 rounded-lg font-medium transition-colors duration-200 shadow-md hover:shadow-lg;
+  @apply bg-white hover:bg-amber-50 text-amber-700 border border-amber-300 px-4 py-2 sm:px-6 sm:py-3 rounded-lg font-medium transition-colors duration-200 shadow-md hover:shadow-lg text-sm sm:text-base;
 }
 
 .card {
@@ -40,7 +40,69 @@ body {
 }
 
 .section-padding {
-  @apply px-4 py-16 md:px-8 lg:px-12;
+  @apply px-4 py-12 sm:py-16 md:px-8 lg:px-12 xl:px-16;
+}
+
+/* Mobile-first responsive utilities */
+.container-responsive {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.text-responsive-xl {
+  @apply text-2xl sm:text-3xl md:text-4xl lg:text-5xl;
+}
+
+.text-responsive-lg {
+  @apply text-xl sm:text-2xl md:text-3xl lg:text-4xl;
+}
+
+.text-responsive-md {
+  @apply text-lg sm:text-xl md:text-2xl;
+}
+
+.text-responsive-sm {
+  @apply text-sm sm:text-base md:text-lg;
+}
+
+/* Grid responsive utilities */
+.grid-responsive-cards {
+  @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8;
+}
+
+.grid-responsive-features {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8;
+}
+
+/* Button responsive improvements */
+.btn-responsive {
+  @apply text-sm sm:text-base px-4 py-2 sm:px-6 sm:py-3;
+}
+
+/* Hero section responsive */
+.hero-content {
+  @apply text-center px-4 sm:px-6 lg:px-8;
+}
+
+.hero-title {
+  @apply text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold;
+}
+
+.hero-subtitle {
+  @apply text-base sm:text-lg md:text-xl lg:text-2xl;
+}
+
+/* Image grid responsive */
+.image-grid-responsive {
+  @apply grid grid-cols-2 gap-2 sm:gap-4;
+}
+
+/* Navigation responsive improvements */
+.nav-logo-text {
+  @apply text-lg sm:text-xl md:text-2xl;
+}
+
+.nav-subtitle {
+  @apply text-xs sm:text-sm;
 }
 
 .font-playfair {
@@ -74,4 +136,45 @@ body {
 [dir="rtl"] .btn-primary,
 [dir="rtl"] .btn-secondary {
   text-align: center;
+}
+
+/* Mobile-specific optimizations */
+@media (max-width: 640px) {
+  .hero-buttons {
+    @apply flex-col space-y-3 space-x-0;
+  }
+
+  .hero-buttons > * {
+    @apply w-full justify-center;
+  }
+
+  .mobile-stack {
+    @apply flex-col space-y-4;
+  }
+
+  .mobile-center {
+    @apply text-center;
+  }
+}
+
+/* Tablet optimizations */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .tablet-grid-2 {
+    @apply grid-cols-2;
+  }
+
+  .tablet-text-center {
+    @apply text-center;
+  }
+}
+
+/* Desktop optimizations */
+@media (min-width: 1025px) {
+  .desktop-grid-3 {
+    @apply grid-cols-3;
+  }
+
+  .desktop-grid-4 {
+    @apply grid-cols-4;
+  }
 }
