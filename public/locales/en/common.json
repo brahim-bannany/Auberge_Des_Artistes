@@ -1,0 +1,64 @@
+{
+  "navigation": {
+    "home": "Home",
+    "rooms": "Rooms",
+    "spaces": "Spaces",
+    "restaurant": "Restaurant",
+    "book": "Book Now",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Ouberge des Artistes",
+    "subtitle": "Experience authentic hospitality in our artistic retreat",
+    "exploreRooms": "Explore Rooms",
+    "bookNow": "Book Now"
+  },
+  "welcome": {
+    "title": "Welcome to Our Artistic Haven",
+    "description": "Nestled in a serene location, Ouberge des Artistes offers a unique blend of comfort, creativity, and culinary excellence. Our guesthouse is designed to inspire and rejuvenate, providing you with an unforgettable experience.",
+    "comfortableRooms": {
+      "title": "Comfortable Rooms",
+      "description": "Beautifully appointed rooms with artistic touches, modern amenities, and stunning views."
+    },
+    "exquisiteCuisine": {
+      "title": "Exquisite Cuisine",
+      "description": "Savor delicious local and international dishes prepared with fresh, seasonal ingredients."
+    },
+    "peacefulSpaces": {
+      "title": "Peaceful Spaces",
+      "description": "Relax in our beautiful garden, refresh in the pool, or find inspiration in our artistic spaces."
+    }
+  },
+  "features": {
+    "title": "Your Perfect Getaway Awaits",
+    "description": "Whether you're seeking a romantic retreat, a family vacation, or a peaceful escape, our guesthouse offers the perfect setting for your stay.",
+    "freeBreakfast": "Free breakfast included",
+    "poolAccess": "Pool and garden access",
+    "restaurant": "On-site restaurant",
+    "artisticAmbiance": "Artistic ambiance",
+    "viewRooms": "View Our Rooms"
+  },
+  "cta": {
+    "title": "Ready for Your Artistic Escape?",
+    "description": "Book your stay today and discover the perfect blend of comfort, creativity, and cuisine.",
+    "reserveRoom": "Reserve Your Room"
+  },
+  "footer": {
+    "copyright": "© 2024 Ouberge des Artistes. All rights reserved."
+  },
+  "common": {
+    "price": "Price",
+    "perNight": "/night",
+    "features": "Features",
+    "amenities": "Amenities",
+    "size": "Size",
+    "beds": "Beds",
+    "view": "View",
+    "reserve": "Reserve",
+    "reserveViaWhatsApp": "Reserve via WhatsApp",
+    "contactUs": "Contact Us",
+    "openingHours": "Opening Hours",
+    "daily": "Daily",
+    "needHelp": "Need Help?"
+  }
+}
