@@ -70,9 +70,15 @@ export function useTranslations(namespace = 'common') {
     return typeof current === 'string' ? current : path;
   };
 
-  const t = (key: string, fallback?: string): string => {
+  const t = (key: string, fallback?: string | string[]): any => {
     const result = getNestedValue(translations, key);
-    return result !== key ? result : (fallback || key);
+    if (result !== key) {
+      return result;
+    }
+    if (Array.isArray(fallback)) {
+      return fallback;
+    }
+    return fallback || key;
   };
 
   return { t, currentLang, isRTL: currentLang === 'ar' };
