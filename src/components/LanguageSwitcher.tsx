@@ -1,25 +1,49 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { useRouter } from 'next/router';
-import { Globe } from 'lucide-react';
 
 const languages = [
-  { code: 'fr', name: 'Français', flag: '🇫🇷' },
-  { code: 'en', name: 'English', flag: '🇬🇧' },
-  { code: 'ar', name: 'العربية', flag: '🇲🇦' },
+  { code: 'fr', name: 'Français', flag: '🇫🇷', dir: 'ltr' },
+  { code: 'en', name: 'English', flag: '🇬🇧', dir: 'ltr' },
+  { code: 'ar', name: 'العربية', flag: '🇲🇦', dir: 'rtl' },
 ];
 
 export default function LanguageSwitcher() {
   const [isOpen, setIsOpen] = useState(false);
-  const router = useRouter();
-  const { locale, locales, asPath } = router;
+  const [currentLang, setCurrentLang] = useState(languages[0]);
 
-  const currentLanguage = languages.find(lang => lang.code === locale) || languages[0];
+  useEffect(() => {
+    // Get language from localStorage or browser language
+    const savedLang = localStorage.getItem('language');
+    const browserLang = navigator.language.substring(0, 2);
+    
+    let selectedLang = languages[0]; // Default to French
+    
+    if (savedLang) {
+      selectedLang = languages.find(lang => lang.code === savedLang) || languages[0];
+    } else if (browserLang) {
+      selectedLang = languages.find(lang => lang.code === browserLang) || languages[0];
+    }
+    
+    setCurrentLang(selectedLang);
+    updateHTMLAttributes(selectedLang);
+  }, []);
 
-  const handleLanguageChange = (langCode: string) => {
+  const updateHTMLAttributes = (language: typeof languages[0]) => {
+    document.documentElement.lang = language.code;
+    document.documentElement.dir = language.dir;
+    
+    // Dispatch custom event to notify components of language change
+    window.dispatchEvent(new CustomEvent('languageChange', { 
+      detail: { language: language.code, dir: language.dir }
+    }));
+  };
+
+  const handleLanguageChange = (language: typeof languages[0]) => {
+    setCurrentLang(language);
+    localStorage.setItem('language', language.code);
+    updateHTMLAttributes(language);
     setIsOpen(false);
-    router.push(asPath, asPath, { locale: langCode });
   };
 
   useEffect(() => {
@@ -41,9 +65,9 @@ export default function LanguageSwitcher() {
         className="flex items-center space-x-2 px-3 py-2 rounded-lg hover:bg-amber-50 transition-colors duration-200"
         aria-label="Language selector"
       >
-        <span className="text-lg">{currentLanguage.flag}</span>
+        <span className="text-lg">{currentLang.flag}</span>
         <span className="hidden sm:inline text-sm font-medium text-gray-700">
-          {currentLanguage.name}
+          {currentLang.name}
         </span>
         <svg
           className={`w-4 h-4 text-gray-500 transition-transform duration-200 ${
@@ -63,16 +87,16 @@ export default function LanguageSwitcher() {
             {languages.map((lang) => (
               <button
                 key={lang.code}
-                onClick={() => handleLanguageChange(lang.code)}
+                onClick={() => handleLanguageChange(lang)}
                 className={`flex items-center w-full px-4 py-3 text-sm hover:bg-amber-50 transition-colors duration-200 ${
-                  locale === lang.code
+                  currentLang.code === lang.code
                     ? 'bg-amber-50 text-amber-700 font-medium'
                     : 'text-gray-700'
                 }`}
               >
                 <span className="text-lg mr-3">{lang.flag}</span>
                 <span className="flex-1 text-left">{lang.name}</span>
-                {locale === lang.code && (
+                {currentLang.code === lang.code && (
                   <div className="w-2 h-2 bg-amber-600 rounded-full"></div>
                 )}
               </button>
