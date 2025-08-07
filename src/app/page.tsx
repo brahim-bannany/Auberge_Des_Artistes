@@ -1,8 +1,13 @@
+'use client';
+
 import Navigation from '@/components/Navigation';
 import Link from 'next/link';
 import Image from 'next/image';
+import { useTranslations } from '@/hooks/useTranslations';
 
 export default function Home() {
+  const { t } = useTranslations();
+
   return (
     <div className="min-h-screen">
       <Navigation />
@@ -19,17 +24,17 @@ export default function Home() {
         
         <div className="relative z-20 text-center text-white max-w-4xl mx-auto px-4">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 font-playfair">
-            Ouberge des Artistes
+            {t('hero.title')}
           </h1>
           <p className="text-xl md:text-2xl mb-8 font-inter opacity-90">
-            Experience authentic hospitality in our artistic retreat
+            {t('hero.subtitle')}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/rooms" className="btn-primary text-lg">
-              Explore Rooms
+              {t('hero.exploreRooms')}
             </Link>
             <Link href="/book" className="btn-secondary bg-white/20 border-white text-white hover:bg-white hover:text-amber-800">
-              Book Now
+              {t('hero.bookNow')}
             </Link>
           </div>
         </div>
@@ -39,12 +44,10 @@ export default function Home() {
       <section className="section-padding bg-white">
         <div className="max-w-6xl mx-auto text-center">
           <h2 className="text-4xl md:text-5xl font-bold text-amber-800 mb-8 font-playfair">
-            Welcome to Our Artistic Haven
+            {t('welcome.title')}
           </h2>
           <p className="text-lg text-gray-700 mb-12 max-w-3xl mx-auto font-inter">
-            Nestled in a serene location, Ouberge des Artistes offers a unique blend of comfort, 
-            creativity, and culinary excellence. Our guesthouse is designed to inspire and rejuvenate, 
-            providing you with an unforgettable experience.
+            {t('welcome.description')}
           </p>
           
           <div className="grid md:grid-cols-3 gap-8">
@@ -52,9 +55,9 @@ export default function Home() {
               <div className="w-20 h-20 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <span className="text-3xl">🏨</span>
               </div>
-              <h3 className="text-2xl font-semibold text-amber-800 mb-4 font-playfair">Comfortable Rooms</h3>
+              <h3 className="text-2xl font-semibold text-amber-800 mb-4 font-playfair">{t('welcome.comfortableRooms.title')}</h3>
               <p className="text-gray-600 font-inter">
-                Beautifully appointed rooms with artistic touches, modern amenities, and stunning views.
+                {t('welcome.comfortableRooms.description')}
               </p>
             </div>
             
@@ -62,9 +65,9 @@ export default function Home() {
               <div className="w-20 h-20 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <span className="text-3xl">🍽️</span>
               </div>
-              <h3 className="text-2xl font-semibold text-amber-800 mb-4 font-playfair">Exquisite Cuisine</h3>
+              <h3 className="text-2xl font-semibold text-amber-800 mb-4 font-playfair">{t('welcome.exquisiteCuisine.title')}</h3>
               <p className="text-gray-600 font-inter">
-                Savor delicious local and international dishes prepared with fresh, seasonal ingredients.
+                {t('welcome.exquisiteCuisine.description')}
               </p>
             </div>
             
@@ -72,9 +75,9 @@ export default function Home() {
               <div className="w-20 h-20 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <span className="text-3xl">🌳</span>
               </div>
-              <h3 className="text-2xl font-semibold text-amber-800 mb-4 font-playfair">Peaceful Spaces</h3>
+              <h3 className="text-2xl font-semibold text-amber-800 mb-4 font-playfair">{t('welcome.peacefulSpaces.title')}</h3>
               <p className="text-gray-600 font-inter">
-                Relax in our beautiful garden, refresh in the pool, or find inspiration in our artistic spaces.
+                {t('welcome.peacefulSpaces.description')}
               </p>
             </div>
           </div>
