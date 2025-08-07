@@ -90,11 +90,10 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl font-bold text-amber-800 mb-6 font-playfair">
-                Your Perfect Getaway Awaits
+                {t('features.title')}
               </h2>
               <p className="text-lg text-gray-700 mb-8 font-inter">
-                Whether you're seeking a romantic retreat, a family vacation, or a peaceful escape, 
-                our guesthouse offers the perfect setting for your stay.
+                {t('features.description')}
               </p>
               
               <div className="space-y-4">
@@ -102,31 +101,31 @@ export default function Home() {
                   <div className="w-8 h-8 bg-amber-200 rounded-full flex items-center justify-center">
                     <span className="text-amber-800">✓</span>
                   </div>
-                  <span className="text-gray-700 font-inter">Free breakfast included</span>
+                  <span className="text-gray-700 font-inter">{t('features.freeBreakfast')}</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <div className="w-8 h-8 bg-amber-200 rounded-full flex items-center justify-center">
                     <span className="text-amber-800">✓</span>
                   </div>
-                  <span className="text-gray-700 font-inter">Pool and garden access</span>
+                  <span className="text-gray-700 font-inter">{t('features.poolAccess')}</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <div className="w-8 h-8 bg-amber-200 rounded-full flex items-center justify-center">
                     <span className="text-amber-800">✓</span>
                   </div>
-                  <span className="text-gray-700 font-inter">On-site restaurant</span>
+                  <span className="text-gray-700 font-inter">{t('features.restaurant')}</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <div className="w-8 h-8 bg-amber-200 rounded-full flex items-center justify-center">
                     <span className="text-amber-800">✓</span>
                   </div>
-                  <span className="text-gray-700 font-inter">Artistic ambiance</span>
+                  <span className="text-gray-700 font-inter">{t('features.artisticAmbiance')}</span>
                 </div>
               </div>
               
               <div className="mt-8">
                 <Link href="/rooms" className="btn-primary">
-                  View Our Rooms
+                  {t('features.viewRooms')}
                 </Link>
               </div>
             </div>
@@ -171,13 +170,13 @@ export default function Home() {
       <section className="section-padding bg-amber-800 text-white text-center">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 font-playfair">
-            Ready for Your Artistic Escape?
+            {t('cta.title')}
           </h2>
           <p className="text-xl mb-8 opacity-90 font-inter">
-            Book your stay today and discover the perfect blend of comfort, creativity, and cuisine.
+            {t('cta.description')}
           </p>
           <Link href="/book" className="btn-secondary bg-white text-amber-800 hover:bg-amber-50">
-            Reserve Your Room
+            {t('cta.reserveRoom')}
           </Link>
         </div>
       </section>
@@ -191,7 +190,7 @@ export default function Home() {
             </div>
             <span className="text-xl font-bold font-playfair">Ouberge des Artistes</span>
           </div>
-          <p className="text-gray-400 font-inter">&copy; 2024 Ouberge des Artistes. All rights reserved.</p>
+          <p className="text-gray-400 font-inter">{t('footer.copyright')}</p>
         </div>
       </footer>
     </div>
