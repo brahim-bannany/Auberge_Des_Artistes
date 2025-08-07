@@ -123,7 +123,7 @@ export default function RoomsPage() {
                   <div className="mb-6">
                     <h4 className="text-lg font-semibold text-amber-800 mb-3">{tCommon('common.features')}:</h4>
                     <div className="grid grid-cols-2 gap-2">
-                      {t(`rooms.${room.key}.features`, []).map((feature: string, index: number) => (
+                      {(Array.isArray(t(`rooms.${room.key}.features`)) ? t(`rooms.${room.key}.features`) : []).map((feature: string, index: number) => (
                         <div key={index} className="flex items-center space-x-2">
                           <span className="w-2 h-2 bg-amber-600 rounded-full"></span>
                           <span className="text-sm text-gray-700 font-inter">{feature}</span>
