@@ -55,19 +55,19 @@ export function useTranslations(namespace = 'common') {
     }
   };
 
-  const getNestedValue = (obj: TranslationKeys, path: string): string => {
+  const getNestedValue = (obj: TranslationKeys, path: string): any => {
     const keys = path.split('.');
-    let current = obj;
-    
+    let current: any = obj;
+
     for (const key of keys) {
       if (current && typeof current === 'object' && key in current) {
-        current = current[key] as TranslationKeys;
+        current = current[key];
       } else {
         return path; // Return the key if translation not found
       }
     }
-    
-    return typeof current === 'string' ? current : path;
+
+    return current;
   };
 
   const t = (key: string, fallback?: string | string[]): any => {
