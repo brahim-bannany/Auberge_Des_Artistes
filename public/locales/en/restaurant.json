@@ -1,0 +1,41 @@
+{
+  "title": "Restaurant Menu",
+  "subtitle": "Savor the flavors of Morocco and international cuisine in our welcoming restaurant. Fresh ingredients, traditional recipes, and artistic presentation await you.",
+  "dining": {
+    "title": "Dining Experience",
+    "description": "Our restaurant combines traditional Moroccan hospitality with contemporary dining. Enjoy your meal in our beautifully decorated dining room or on our garden terrace under the stars.",
+    "features": [
+      "Fresh, locally sourced ingredients",
+      "Indoor and outdoor seating",
+      "Vegetarian and vegan options",
+      "Wine and beverage selection"
+    ]
+  },
+  "categories": {
+    "appetizers": "🥗 Appetizers",
+    "mains": "🍽️ Main Courses",
+    "desserts": "🍰 Desserts",
+    "beverages": "🥤 Beverages",
+    "breakfast": "🥐 Breakfast"
+  },
+  "hours": {
+    "title": "Opening Hours",
+    "breakfast": {
+      "title": "Breakfast",
+      "time": "7:00 AM - 11:00 AM",
+      "schedule": "Daily"
+    },
+    "dinner": {
+      "title": "Dinner",
+      "time": "6:00 PM - 10:00 PM",
+      "schedule": "Daily"
+    },
+    "note": "🍽️ Reservations recommended for dinner service",
+    "contact": "Contact us via WhatsApp to reserve your table"
+  },
+  "cta": {
+    "title": "Reserve Your Table",
+    "description": "Experience our culinary artistry. Make a reservation for an unforgettable dining experience.",
+    "button": "Reserve via WhatsApp"
+  }
+}
