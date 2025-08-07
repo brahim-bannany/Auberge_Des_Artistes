@@ -87,6 +87,9 @@ const Navigation = () => {
                   {item.label}
                 </Link>
               ))}
+              <div className="px-3 py-2">
+                <LanguageSwitcher />
+              </div>
             </div>
           </div>
         )}
