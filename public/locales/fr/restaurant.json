@@ -1,0 +1,41 @@
+{
+  "title": "Menu du Restaurant",
+  "subtitle": "Savourez les saveurs du Maroc et de la cuisine internationale dans notre restaurant accueillant. Des ingrédients frais, des recettes traditionnelles et une présentation artistique vous attendent.",
+  "dining": {
+    "title": "Expérience Culinaire",
+    "description": "Notre restaurant combine l'hospitalité traditionnelle marocaine avec une cuisine contemporaine. Profitez de votre repas dans notre salle à manger magnifiquement décorée ou sur notre terrasse de jardin sous les étoiles.",
+    "features": [
+      "Ingrédients frais et locaux",
+      "Places assises intérieures et extérieures",
+      "Options végétariennes et véganes",
+      "Sélection de vins et boissons"
+    ]
+  },
+  "categories": {
+    "appetizers": "🥗 Entrées",
+    "mains": "🍽️ Plats Principaux",
+    "desserts": "🍰 Desserts",
+    "beverages": "🥤 Boissons",
+    "breakfast": "🥐 Petit-Déjeuner"
+  },
+  "hours": {
+    "title": "Heures d'Ouverture",
+    "breakfast": {
+      "title": "Petit-Déjeuner",
+      "time": "7h00 - 11h00",
+      "schedule": "Quotidien"
+    },
+    "dinner": {
+      "title": "Dîner",
+      "time": "18h00 - 22h00",
+      "schedule": "Quotidien"
+    },
+    "note": "🍽️ Réservations recommandées pour le service du dîner",
+    "contact": "Contactez-nous via WhatsApp pour réserver votre table"
+  },
+  "cta": {
+    "title": "Réservez Votre Table",
+    "description": "Découvrez notre art culinaire. Faites une réservation pour une expérience culinaire inoubliable.",
+    "button": "Réserver via WhatsApp"
+  }
+}
