@@ -135,7 +135,7 @@ export default function RoomsPage() {
                   <div className="mb-8">
                     <h4 className="text-lg font-semibold text-amber-800 mb-3">Included Bonuses:</h4>
                     <div className="flex flex-wrap gap-2">
-                      {t(`rooms.${room.key}.bonuses`, []).map((bonus: string, index: number) => (
+                      {(Array.isArray(t(`rooms.${room.key}.bonuses`)) ? t(`rooms.${room.key}.bonuses`) : []).map((bonus: string, index: number) => (
                         <span
                           key={index}
                           className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium"
