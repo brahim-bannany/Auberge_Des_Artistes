@@ -8,14 +8,14 @@
     "contact": "Contact"
   },
   "hero": {
-    "title": "Ouberge des Artistes",
+    "title": "Auberge des Artistes",
     "subtitle": "Experience authentic hospitality in our artistic retreat",
     "exploreRooms": "Explore Rooms",
     "bookNow": "Book Now"
   },
   "welcome": {
     "title": "Welcome to Our Artistic Haven",
-    "description": "Nestled in a serene location, Ouberge des Artistes offers a unique blend of comfort, creativity, and culinary excellence. Our guesthouse is designed to inspire and rejuvenate, providing you with an unforgettable experience.",
+    "description": "Nestled in a serene location, Auberge des Artistes offers a unique blend of comfort, creativity, and culinary excellence. Our guesthouse is designed to inspire and rejuvenate, providing you with an unforgettable experience.",
     "comfortableRooms": {
       "title": "Comfortable Rooms",
       "description": "Beautifully appointed rooms with artistic touches, modern amenities, and stunning views."
@@ -44,7 +44,7 @@
     "reserveRoom": "Reserve Your Room"
   },
   "footer": {
-    "copyright": "© 2024 Ouberge des Artistes. All rights reserved."
+    "copyright": "© 2024 Auberge des Artistes. All rights reserved."
   },
   "common": {
     "price": "Price",
