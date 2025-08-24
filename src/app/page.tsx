@@ -188,7 +188,7 @@ export default function Home() {
             <div className="w-6 h-6 sm:w-8 sm:h-8 bg-gradient-to-br from-amber-400 to-orange-500 rounded-full flex items-center justify-center">
               <span className="text-white font-bold text-xs sm:text-sm font-playfair">OA</span>
             </div>
-            <span className="text-lg sm:text-xl font-bold font-playfair">Ouberge des Artistes</span>
+            <span className="text-lg sm:text-xl font-bold font-playfair">Auberge des Artistes</span>
           </div>
           <p className="text-sm sm:text-base text-gray-400 font-inter">{t('footer.copyright')}</p>
         </div>

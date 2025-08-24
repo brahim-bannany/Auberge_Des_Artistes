@@ -31,11 +31,11 @@ const Navigation = () => {
               <span className="text-white font-bold text-lg sm:text-xl font-playfair">OA</span>
             </div>
             <div className="hidden sm:block">
-              <h1 className="nav-logo-text font-bold text-amber-800 font-playfair">Ouberge des Artistes</h1>
+              <h1 className="nav-logo-text font-bold text-amber-800 font-playfair">Auberge des Artistes</h1>
               <p className="nav-subtitle text-amber-600 font-inter">Guesthouse & Restaurant</p>
             </div>
             <div className="block sm:hidden">
-              <h1 className="text-lg font-bold text-amber-800 font-playfair">Ouberge</h1>
+              <h1 className="text-lg font-bold text-amber-800 font-playfair">Auberge</h1>
             </div>
           </Link>
 

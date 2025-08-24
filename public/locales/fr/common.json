@@ -8,14 +8,14 @@
     "contact": "Contact"
   },
   "hero": {
-    "title": "Ouberge des Artistes",
+    "title": "Auberge des Artistes",
     "subtitle": "Découvrez l'hospitalité authentique dans notre refuge artistique",
     "exploreRooms": "Découvrir les Chambres",
     "bookNow": "Réserver Maintenant"
   },
   "welcome": {
     "title": "Bienvenue dans Notre Havre Artistique",
-    "description": "Niché dans un lieu serein, l'Ouberge des Artistes offre un mélange unique de confort, de créativité et d'excellence culinaire. Notre maison d'hôtes est conçue pour inspirer et revitaliser, vous offrant une expérience inoubliable.",
+    "description": "Niché dans un lieu serein, l'Auberge des Artistes offre un mélange unique de confort, de créativité et d'excellence culinaire. Notre maison d'hôtes est conçue pour inspirer et revitaliser, vous offrant une expérience inoubliable.",
     "comfortableRooms": {
       "title": "Chambres Confortables",
       "description": "Chambres magnifiquement aménagées avec des touches artistiques, des équipements modernes et des vues imprenables."
@@ -44,7 +44,7 @@
     "reserveRoom": "Réserver Votre Chambre"
   },
   "footer": {
-    "copyright": "© 2024 Ouberge des Artistes. Tous droits réservés."
+    "copyright": "© 2024 Auberge des Artistes. Tous droits réservés."
   },
   "common": {
     "price": "Prix",

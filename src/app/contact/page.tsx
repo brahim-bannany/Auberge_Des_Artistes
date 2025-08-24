@@ -5,14 +5,14 @@ import Image from 'next/image';
 
 export default function ContactPage() {
   const handleWhatsAppContact = () => {
-    const message = "Hello, I would like to get in touch regarding Ouberge des Artistes. Please provide more information.";
+    const message = "Hello, I would like to get in touch regarding Auberge des Artistes. Please provide more information.";
     const phoneNumber = '+212625784105';
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
   };
 
   const handleEmailContact = () => {
-    window.location.href = 'mailto:info@oubergedesartistes.com?subject=Inquiry about Ouberge des Artistes';
+    window.location.href = 'mailto:info@aubergedesartistes.com?subject=Inquiry about Auberge des Artistes';
   };
 
   return (
@@ -26,7 +26,7 @@ export default function ContactPage() {
             Contact Us
           </h1>
           <p className="text-xl text-gray-700 font-inter">
-            We're here to help make your stay at Ouberge des Artistes unforgettable. 
+            We're here to help make your stay at Auberge des Artistes unforgettable. 
             Reach out to us for reservations, questions, or special arrangements.
           </p>
         </div>
@@ -66,7 +66,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="text-xl font-semibold text-amber-800 mb-2">Email</h3>
-                      <p className="text-gray-700 font-inter mb-3">info@oubergedesartistes.com</p>
+                      <p className="text-gray-700 font-inter mb-3">info@aubergedesartistes.com</p>
                       <button
                         onClick={handleEmailContact}
                         className="btn-secondary text-sm"

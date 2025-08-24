@@ -25,8 +25,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Ouberge des Artistes - Guesthouse & Restaurant",
-  description: "Experience authentic hospitality at Ouberge des Artistes - your artistic retreat with comfortable rooms, delicious cuisine, and beautiful spaces.",
+  title: "Auberge des Artistes - Guesthouse & Restaurant",
+  description: "Experience authentic hospitality at Auberge des Artistes - your artistic retreat with comfortable rooms, delicious cuisine, and beautiful spaces.",
 };
 
 export default function RootLayout({
