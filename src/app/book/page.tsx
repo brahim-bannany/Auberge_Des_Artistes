@@ -30,7 +30,7 @@ export default function BookPage() {
     const roomName = selectedRoomData?.label.split(' - ')[0] || selectedRoom;
     const roomPrice = selectedRoomData?.price || 0;
 
-    let message = `Hello, I would like to make a reservation at Ouberge des Artistes:\n\n`;
+    let message = `Hello, I would like to make a reservation at Auberge des Artistes:\n\n`;
     message += `🏨 Room: ${roomName}\n`;
     message += `💰 Price: €${roomPrice}/night\n`;
     message += `📅 Check-in: ${checkIn}\n`;
@@ -59,7 +59,7 @@ export default function BookPage() {
             Book Your Stay
           </h1>
           <p className="text-xl text-gray-700 font-inter">
-            Reserve your perfect room at Ouberge des Artistes. 
+            Reserve your perfect room at Auberge des Artistes. 
             Fill out the form below and we'll confirm your booking via WhatsApp.
           </p>
         </div>
@@ -213,13 +213,13 @@ export default function BookPage() {
               <div className="relative h-64 rounded-xl overflow-hidden shadow-lg">
                 <Image
                   src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
-                  alt="Ouberge des Artistes exterior"
+                  alt="Auberge des Artistes exterior"
                   fill
                   className="object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
                 <div className="absolute bottom-4 left-4 text-white">
-                  <h4 className="text-xl font-bold font-playfair">Ouberge des Artistes</h4>
+                  <h4 className="text-xl font-bold font-playfair">Auberge des Artistes</h4>
                   <p className="font-inter">Your artistic escape awaits</p>
                 </div>
               </div>
@@ -240,7 +240,7 @@ export default function BookPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button
               onClick={() => {
-                const message = "Hello, I have questions about booking a room at Ouberge des Artistes. Can you help me?";
+                const message = "Hello, I have questions about booking a room at Auberge des Artistes. Can you help me?";
                 const phoneNumber = '+212625784105';
                 const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
                 window.open(whatsappUrl, '_blank');
